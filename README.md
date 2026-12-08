@@ -6,6 +6,12 @@ Desenvolvido em Python com **MediaPipe, OpenCV e CustomTkinter**, o GestureMeme 
 
 ---
 
+## 🎥 Demonstração
+
+<img width="300" height="564" alt="hand_tracking_3d_android_gpu gif" src="https://github.com/user-attachments/assets/b233a36d-c404-4a06-a8ab-aca08fc2ffdc" />
+
+---
+
 ## 🚀 Funcionalidades
 
 ### Implementadas
@@ -163,4 +169,4 @@ Projeto desenvolvido para fins acadêmicos e de aprendizado, com foco em Python,
 
 ---
 
-**GestureMeme — Transformando gestos em memes e interações em diversão.** 🎭🤖<img width="300" height="564" alt="hand_tracking_3d_android_gpu gif" src="https://github.com/user-attachments/assets/b233a36d-c404-4a06-a8ab-aca08fc2ffdc" />
+**GestureMeme — Transformando gestos em memes e interações em diversão.** 🎭🤖
