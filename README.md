@@ -1,7 +1,5 @@
 
 
-https://github.com/user-attachments/assets/731aa8b7-6579-40c7-b65f-781e9e646b46
-
 # 🎭 GestureMeme
 
 **Aplicação desktop de visão computacional em tempo real que reconhece gestos manuais e expressões faciais para disparar memes em vídeo e imagem.**
