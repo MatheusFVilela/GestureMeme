@@ -11,16 +11,7 @@ Desenvolvido em Python com **MediaPipe, OpenCV e CustomTkinter**, o GestureMeme 
 ## 🎥 Demonstração
 
 
-
-
-
-
-
-Uploading SaveClip.App_AQPyD0XrrdNlRGTgsyv5JPm93gO5KhmNcXuuMcA_PR1SAHEwZ2kJQZN9-bypl6wWJneEFteCqlZH-qwPWujSVRml5_xlRBDqQqIrATA.mp4…
-
-
-
-
+<img width="300" height="564" alt="hand_tracking_3d_android_gpu gif" src="https://github.com/user-attachments/assets/b233a36d-c404-4a06-a8ab-aca08fc2ffdc" />
 
 
 ---
