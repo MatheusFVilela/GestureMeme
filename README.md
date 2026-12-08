@@ -14,7 +14,11 @@ Desenvolvido em Python com **MediaPipe, OpenCV e CustomTkinter**, o GestureMeme 
 
 
 
-Uploading SaveClip.App_AQNqnMVl7Fkg39McUmPuRgsHbXu2j3GKrPZzh0NroVoHjZyFBI3ravyuircw7zRG_faw6JjK-y1c2TO6MnAreFQM8bkPG0mCrr9nUIA.mp4…
+
+
+Uploading SaveClip.App_AQPyD0XrrdNlRGTgsyv5JPm93gO5KhmNcXuuMcA_PR1SAHEwZ2kJQZN9-bypl6wWJneEFteCqlZH-qwPWujSVRml5_xlRBDqQqIrATA.mp4…
+
+
 
 
 
