@@ -1,0 +1,28 @@
+{
+    "camera": {
+        "indice": 0,
+        "largura": 640,
+        "altura": 480,
+        "espelhada": true
+    },
+    "gestos": {
+        "joinha": true,
+        "nariz": true,
+        "bochecha": true,
+        "sensibilidade": 0.2
+    },
+    "memes": {
+        "tempo_imagem": 3,
+        "video_joinha": "videos\\patixa.mp4",
+        "video_nariz": "videos\\gato_dancando.mp4",
+        "video_bochecha": "videos\\Risa.mp4"
+    },
+    "audio": {
+        "ativado": true,
+        "volume": 80
+    },
+    "aparencia": {
+        "tema": "light",
+        "cor": "roxo"
+    }
+}
